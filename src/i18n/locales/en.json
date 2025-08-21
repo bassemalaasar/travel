@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "offers": "Offers",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Discover Your Next",
+    "titleHighlight": "Adventure",
+    "subtitle": "Explore breathtaking destinations around the world with our expertly crafted travel experiences",
+    "exploreDestinations": "Explore Destinations",
+    "viewOffers": "View Offers"
+  },
+  "stats": {
+    "destinations": "Destinations",
+    "travelers": "Happy Travelers",
+    "experience": "Years Experience",
+    "satisfaction": "Satisfaction Rate"
+  },
+  "sections": {
+    "featuredDestinations": "Featured Destinations",
+    "featuredDestinationsSubtitle": "Discover our handpicked selection of the world's most spectacular travel destinations",
+    "exclusiveOffers": "Exclusive Offers",
+    "exclusiveOffersSubtitle": "Don't miss out on these limited-time deals and special promotions",
+    "popularTrips": "Popular Trip Packages",
+    "popularTripsSubtitle": "Multi-destination adventures carefully curated for the ultimate travel experience",
+    "whyChooseUs": "Why Choose Wanderlust?",
+    "whyChooseUsSubtitle": "We're committed to creating unforgettable travel experiences with unmatched service"
+  },
+  "features": {
+    "expertPlanning": "Expert Planning",
+    "expertPlanningDesc": "Our travel experts craft personalized itineraries tailored to your preferences and budget.",
+    "awardWinning": "Award-Winning Service",
+    "awardWinningDesc": "Recognized globally for excellence in customer service and travel experiences.",
+    "support247": "24/7 Support",
+    "support247Desc": "Round-the-clock assistance to ensure your journey is smooth and worry-free."
+  },
+  "cta": {
+    "readyToStart": "Ready to Start Your Adventure?",
+    "readyToStartDesc": "Let us help you create memories that will last a lifetime. Contact us today to begin planning your perfect getaway.",
+    "getStarted": "Get Started Today"
+  },
+  "common": {
+    "bookNow": "Book Now",
+    "viewDetails": "View Details",
+    "claimOffer": "Claim Offer",
+    "viewAll": "View All",
+    "featured": "Featured",
+    "popular": "Popular",
+    "save": "Save",
+    "rating": "Rating",
+    "reviews": "Reviews",
+    "whatsIncluded": "What's Included",
+    "validUntil": "Valid until",
+    "limitedTime": "Limited time offer - expires soon!",
+    "loading": "Loading...",
+    "error": "Error occurred",
+    "success": "Success!"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Ready to plan your next adventure? We're here to help make your travel dreams come true.",
+    "contactInfo": "Contact Information",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "businessHours": "Business Hours",
+    "emergencySupport": "Emergency Support",
+    "emergencyDesc": "For urgent travel assistance, call our 24/7 emergency hotline:",
+    "sendMessage": "Send Us a Message",
+    "fullName": "Full Name",
+    "emailAddress": "Email Address",
+    "phoneNumber": "Phone Number",
+    "interestedDestination": "Interested Destination",
+    "preferredTravelDate": "Preferred Travel Date",
+    "message": "Message",
+    "sendingMessage": "Sending Message...",
+    "messageSent": "Message Sent!",
+    "thankYou": "Thank you for contacting us. We'll get back to you within 24 hours.",
+    "note": "We typically respond to all inquiries within 24 hours during business days. For urgent matters, please call us directly."
+  },
+  "admin": {
+    "login": "Admin Login",
+    "loginSubtitle": "Access the admin panel to manage your travel agency",
+    "username": "Username",
+    "password": "Password",
+    "loginButton": "Login to Admin Panel",
+    "authenticating": "Authenticating...",
+    "invalidPassword": "Invalid password. Please try again.",
+    "demoCredentials": "Demo Credentials:",
+    "backToWebsite": "← Back to Website",
+    "adminPanel": "Admin Panel",
+    "logout": "Logout",
+    "manageDestinations": "Manage Destinations",
+    "manageOffers": "Manage Offers",
+    "manageTrips": "Manage Trips",
+    "addNew": "Add New",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirmDelete": "Are you sure you want to delete this item?"
+  },
+  "seo": {
+    "homeTitle": "Wanderlust Travel Agency - Discover Amazing Destinations Worldwide",
+    "homeDescription": "Explore the world with Wanderlust Travel Agency. Book amazing destinations, exclusive offers, and unforgettable trips. Expert travel planning with 24/7 support.",
+    "destinationsTitle": "Travel Destinations - Explore the World | Wanderlust",
+    "destinationsDescription": "Discover breathtaking travel destinations worldwide. From tropical paradises to cultural adventures, find your perfect getaway with Wanderlust Travel Agency.",
+    "offersTitle": "Exclusive Travel Offers & Deals | Wanderlust Travel Agency",
+    "offersDescription": "Save big on your next adventure with our exclusive travel offers and deals. Limited-time promotions on destinations worldwide.",
+    "contactTitle": "Contact Us - Plan Your Perfect Trip | Wanderlust Travel Agency",
+    "contactDescription": "Get in touch with our travel experts to plan your perfect adventure. 24/7 support and personalized travel planning services."
+  }
+}
